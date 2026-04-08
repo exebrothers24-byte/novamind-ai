@@ -1,0 +1,21 @@
+{
+  "overview": "A dark, futuristic landing page for NovaMind AI — a conversational AI chatbot. Features a hero section with live badge, stats bar, How it Works steps, and a call-to-action section.",
+  "features": [
+    "Dark futuristic design with cyan/blue accents",
+    "Animated hero section with live badge and CTA buttons",
+    "Stats bar showing key metrics",
+    "How It Works section with 3 steps",
+    "Final CTA section",
+    "Responsive navigation with mobile menu"
+  ],
+  "category": "showcase",
+  "tags": [
+    "ai",
+    "chatbot",
+    "landing-page",
+    "dark",
+    "futuristic",
+    "novamind"
+  ],
+  "last_updated": "2026-04-08T17:24:30.840Z"
+}
